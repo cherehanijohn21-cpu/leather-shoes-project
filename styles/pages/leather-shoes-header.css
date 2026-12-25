@@ -1,0 +1,105 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+}
+
+.header-container{
+    background: rgb(12, 74, 132);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left-capture{
+    color: white;
+    position: fixed;
+    left: 200px;
+}
+
+.header-left-icon{
+    width: 100px;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.header-middle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.header-middle{
+    gap: 0;
+}
+
+.header-middle input{
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 5px;
+    width: 345px;
+    position: relative;
+    border: none;
+    font-size: 15px;
+    border-radius: 2px;
+}
+
+.search-icon-button{
+    width: 36px;
+    height: 26px;
+    position: absolute;
+    border: none;
+    right: 450px;
+}
+
+.search-icon-image{
+    width: 25px;
+}
+
+.header-right{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.leather-shoes-orders-link{
+    position: fixed;
+    right: 150px;
+}
+
+.leather-shoes-orders-link span{
+    color: white;
+    font-size: 20px;
+    display: flex;
+}
+
+.header-right-link{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 5px;
+}
+
+.header-right-image{
+    width: 60px;
+}
+
+.cart-quantity{
+    color: yellow;
+    font-size: 20px;
+    position: fixed;
+    right: 63px;
+    top: 10px;
+}
+
+.cart-text{
+    color: yellow;
+    font-size: 20px;
+    padding: 2px;
+}
